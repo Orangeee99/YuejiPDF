@@ -16,6 +16,8 @@
 - **大文件阅读** · 按可见区域分块渲染，回翻可复用近期缓存。文档在本机处理。
 
 目前处于初期测试阶段。欢迎到 [Issues](https://github.com/Orangeee99/YuejiPDF/issues) 报告问题、提出需求或交流使用体验。
+作者微信如下：
+[![微信](assets/weixin.jpg)](assets/weixin.jpg)
 
 ## 下载与许可
 
