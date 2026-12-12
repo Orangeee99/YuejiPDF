@@ -1,29 +1,58 @@
-<p align="center"><img src="assets/yuejipdf-logo.png" width="88" alt="阅记PDF 图标"></p>
-<h1 align="center">阅记PDF</h1>
-<p align="center"><strong>完全免费的 Windows PDF 阅读、批注与整理工具</strong></p>
-<p align="center"><a href="https://github.com/Orangeee99/YuejiPDF/releases"><strong>下载 Windows x64 便携版或安装版</strong></a></p>
+# 阅记 PDF
 
-| 阅读与批注 | 笔记本与最近打开 | 分屏对照 |
-| :---: | :---: | :---: |
-| [![高效阅读，随手批注](assets/cover.jpg)](assets/cover.jpg) | [![分组收藏，快速续读](assets/notebook.jpg)](assets/notebook.jpg) | [![同文档或不同文档分屏](assets/split-view.jpg)](assets/split-view.jpg) |
+**在 Windows 上读 PDF、标重点、做笔记。** 免费使用，文档在本机处理。
 
-| 常用 PDF 工具 | 三种主题 | 大文件阅读 |
-| :---: | :---: | :---: |
-| [![页面整理与常用工具](assets/pdf-tools.jpg)](assets/pdf-tools.jpg) | [![浅色、暗色和暖色](assets/themes.jpg)](assets/themes.jpg) | [![局部渲染与页面缓存](assets/large-files.jpg)](assets/large-files.jpg) |
+[GitHub 下载](https://github.com/Orangeee99/YuejiPDF/releases/tag/V0.6.9) · [Gitee 下载](https://gitee.com/O-Orangeee/yuejiPDF/releases) · [反馈](https://github.com/Orangeee99/YuejiPDF/issues)
 
-- **读和标注** · 支持高亮、文字、便签和手绘。同一份或不同 PDF 都可分屏对照。
-- **找和整理** · 笔记本可分组展开，常用文件随时接着读。支持页面重排、合并、拆分和打印。
-- **大文件阅读** · 按可见区域分块渲染，回翻可复用近期缓存。文档在本机处理。
+## 阅读和批注
 
-目前处于初期测试阶段。欢迎到 [Issues](https://github.com/Orangeee99/YuejiPDF/issues) 报告问题、提出需求或交流使用体验。
-作者微信如下：
+用高亮、下划线和便签标记重点，借助目录回到原文。
 
-<a href="assets/weixin.jpg">
-  <img src="assets/weixin.jpg" alt="作者微信二维码" width="220">
-</a>
+![阅读和批注界面](assets/reading-069.png)
 
-## 下载与许可
+## 边读边做笔记
 
-到 [Releases](https://github.com/Orangeee99/YuejiPDF/releases) 选择 Windows x64 便携版或安装版。便携版下载单个 EXE 后双击即可运行。对应源码、构建说明及第三方许可随版本提供。
+右侧文档笔记支持插入页码和单独导出。
 
-阅记PDF基于 [jimmgreen/LumenPDF](https://github.com/jimmgreen/LumenPDF) 开发，沿用 [GNU AGPL v3 或更新版本](https://www.gnu.org/licenses/agpl-3.0.html)。
+![边读边做笔记界面](assets/notes-full-069.png)
+
+## 分屏对照
+
+支持左右和上下拆分，可对照同一份 PDF 的不同页，也可打开两个文档。
+
+![分屏对照界面](assets/split-full-069.png)
+
+## 编辑 PDF
+
+原位编辑可选中的段落，插入、移动或替换图片。
+
+![编辑 PDF界面](assets/edit-full-069.png)
+
+<details>
+<summary>笔记本、最近打开、页面整理与主题</summary>
+
+### 我的笔记本
+
+![完整的笔记本主页](assets/notebook-full-069.png)
+
+### 最近打开
+
+![完整的最近打开界面](assets/recent-full-069.png)
+
+### 页面整理
+
+![页面网格和页面工具](assets/pages-full-069.png)
+
+### 自定义主题
+
+![暖色主题阅读界面](assets/theme-full-069.png)
+
+</details>
+
+## 下载 V0.6.9
+
+- **便携版** `YuejiPDF-V0.6.9-portable.exe`，下载后直接运行。
+- **安装版** `YuejiPDF-0.6.9-setup.exe`，可关联 PDF 文件。
+- 发布附件同时提供 SHA-256 校验清单、源码和许可说明。
+
+适用于 Windows x64。基于 [LumenPDF](https://github.com/jimmgreen/LumenPDF) 的独立修改版，按 GNU AGPL v3 或更新版本分发。
