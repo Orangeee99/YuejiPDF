@@ -28,7 +28,6 @@
 
 ![编辑 PDF界面](assets/edit-full-069.png)
 
-<details>
 <summary>笔记本、最近打开、页面整理与主题</summary>
 
 ### 我的笔记本
