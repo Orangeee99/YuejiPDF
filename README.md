@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **本项目已正式更名并迁移至全新仓库：[Sola PDF](https://github.com/Orangeee99/Sola-PDF)（[Gitee 国内镜像](https://gitee.com/O-Orangeee/sola-pdf)）**
+>
+> 后续所有新版本发布、功能更新与问题反馈均在新仓库进行。原「阅记PDF」用户可直接通过应用内在线更新，或前往 [Sola PDF Releases](https://github.com/Orangeee99/Sola-PDF/releases/latest) 下载 **Sola PDF V0.1.2**，升级后原有设置、历史记录、笔记本、文档笔记与签名图章均会自动迁移。
+
+---
+
 # 阅记 PDF
 
 **在 Windows 上读 PDF、标重点、做笔记。** 免费使用，文档在本机处理。
